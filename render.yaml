@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: geo-agent
+    env: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
